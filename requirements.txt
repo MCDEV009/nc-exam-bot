@@ -2,3 +2,4 @@ pyTelegramBotAPI
 numpy
 sympy
 flask
+gunicorn
