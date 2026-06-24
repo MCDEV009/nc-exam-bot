@@ -12,8 +12,7 @@ from exam import (
 from rasch import check_questions, sigmoid
 
 TOKEN       = os.environ.get("BOT_TOKEN", "8927405823:AAH3Z-BVJ9eC_Um2IPMZPgtUjGX6x1sWMxM")
-WEBHOOK_URL = os.environ.get("WEBHOOK_URL", "nc-exam-bot-production.up.railway.app")  # https://your-app.onrender.com
-
+WEBHOOK_URL = os.environ.get("WEBHOOK_URL", "nc-exam-bot-production.up.railway.app")  
 bot = telebot.TeleBot(TOKEN)
 app = Flask(__name__)
 
